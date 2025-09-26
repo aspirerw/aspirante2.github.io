@@ -1,0 +1,11 @@
+PASOS:para ejecutar la base de datos
+
+1. abrir xampp iniciar APACHE y MYSQL
+2. entrar http://localhost:8080/phpmyadmin/
+3. crear una nueva base de datos con el nombre de opd
+3.1. importar la base de datos de sql que esta en la carpeta de (exportar)
+4. ingresar a la base de datos 
+4.1 ingresar a la administracion http://localhost:8080/OnlinePizzaDelivery/admin/login.php 
+4.1.1. nombre de usuario (admin) contrasena (admin) para ingresar como administrador
+4.2 ingresara la pagina principal http://localhost:8080/OnlinePizzaDelivery/index.php
+5. registrarse a la base de datos en la parte de (inscribirse)	
